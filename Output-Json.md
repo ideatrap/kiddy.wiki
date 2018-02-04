@@ -1,5 +1,5 @@
 Json Output
-
+```json
 {'activity_id': 11,
  'activity_name': 'Keppel Centre for Art Education at National Gallery '
                   'Singapore',
@@ -14,3 +14,4 @@ Json Output
  'child_id': 1,
  'date': '2018-01-27',
  'time': 'Afternoon'}
+```
